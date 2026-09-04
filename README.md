@@ -72,19 +72,26 @@ EffMeet-Bot 是一套面向四人小组实验的本地控制系统。它在 Wind
 
 ## 数据产出
 
-默认导出目录：
+默认导出目录为：
 
 ```text
 C:\Users\<用户名>\Documents\EffMeet_Recordings
 ```
 
-每组实验目录格式：
+每组实验以如下格式保存：
 
 ```text
 YYYYMMDD_HHMMSS_groupNNN/
 ```
 
-目录包括 node1 至 node4 的 WAV、会话 JSON、包含 SHA-256 的 manifest 和实验元数据。未成功导出的文件会保留在 `cloud_brain/data/recording_staging/`，不要在排查完成前删除。
+目录通常包括：
+
+- `node1` 至 `node4` 的 WAV 音频；
+- 会话 JSON；
+- 包含 SHA-256 的 manifest；
+- 相关实验元数据。
+
+未成功导出的文件会保留在 `cloud_brain/data/recording_staging/`，不要在排查完成前删除。
 
 ## 常见问题
 
